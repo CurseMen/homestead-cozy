@@ -1,0 +1,194 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "homestead"
+	group: ""
+	id: "1B9668460B819C10"
+	images: [
+		{
+			height: 15.0d
+			image: "ftbquests:textures/homestead/homestead_quest_bg.png"
+			rotation: 0.0d
+			width: 30.0d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 4.0d
+			image: "ftbquests:textures/homestead/homestead_text_export.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 0.0d
+			y: -4.0d
+		}
+	]
+	order_index: 22
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{homestead.homestead.quests0.description0}"
+				""
+				"{homestead.homestead.quests0.description1}"
+				""
+				"{homestead.homestead.quests0.description2}"
+				""
+				"{homestead.homestead.quests0.description3}"
+				""
+				"{homestead.homestead.quests0.description4}"
+			]
+			icon: {
+				Count: 1
+				id: "patchouli:guide_book"
+				tag: {
+					"patchouli:book": "patchouli:welcome"
+				}
+			}
+			id: "1CDC7463A908FC2B"
+			shape: "diamond"
+			size: 3.0d
+			tasks: [{
+				id: "5DC5561350C7C74F"
+				title: "{homestead.homestead.quests0.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{homestead.homestead.quests1.description0}"
+				""
+				"{homestead.homestead.quests1.description1}"
+				""
+				"{homestead.homestead.quests1.description2}"
+				""
+				"{homestead.homestead.quests1.description3}"
+				""
+				"{homestead.homestead.quests1.description4}"
+				""
+				"{homestead.homestead.quests1.description5}"
+				""
+				"{homestead.homestead.quests1.description6}"
+			]
+			icon: {
+				Count: 1
+				id: "cozystudioscore:golden_leaf"
+				tag: { }
+			}
+			id: "41210CFB89986F2E"
+			tasks: [{
+				id: "1D3EEF5EB344305E"
+				title: "{homestead.homestead.quests1.tasks0.title}"
+				type: "checkmark"
+			}]
+			title: "{homestead.homestead.quests1.title}"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{homestead.homestead.quests2.description0}"
+				""
+				"{homestead.homestead.quests2.description1}"
+				""
+				"{homestead.homestead.quests2.description2}"
+				""
+				"{homestead.homestead.quests2.description3}"
+				""
+				"{homestead.homestead.quests2.description4}"
+				""
+				"{homestead.homestead.quests2.description5}"
+				""
+				"{homestead.homestead.quests2.description6}"
+				""
+				"{homestead.homestead.quests2.description7}"
+				"{homestead.homestead.quests2.description8}"
+			]
+			icon: "cozystudioscore:tranquil_lantern"
+			id: "3A10EB162A3129B6"
+			tasks: [{
+				id: "4811B0D030337DBE"
+				title: "{homestead.homestead.quests2.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			description: [
+				"{homestead.homestead.quests3.description0}"
+				""
+				"{homestead.homestead.quests3.description1}"
+				""
+				"{homestead.homestead.quests3.description2}"
+				""
+				"{homestead.homestead.quests3.description3}"
+				""
+				"{homestead.homestead.quests3.description4}"
+				"{homestead.homestead.quests3.description5}"
+				"{homestead.homestead.quests3.description6}"
+				"{homestead.homestead.quests3.description7}"
+				""
+				"{homestead.homestead.quests3.description8}"
+				""
+				"{homestead.homestead.quests3.description9}"
+				""
+				"{homestead.homestead.quests3.description10}"
+				""
+				"{homestead.homestead.quests3.description11}"
+				"{homestead.homestead.quests3.description12}"
+				"{homestead.homestead.quests3.description13}"
+				"{homestead.homestead.quests3.description14}"
+				""
+				"{homestead.homestead.quests3.description15}"
+				""
+				"{homestead.homestead.quests3.description16}"
+				""
+				"{homestead.homestead.quests3.description17}"
+				""
+				"{homestead.homestead.quests3.description18}"
+				"{homestead.homestead.quests3.description19}"
+			]
+			icon: "phomesteadplushies:mushling_plushie"
+			id: "2BCDA4053CC2E1C2"
+			tasks: [{
+				id: "0A7CD97BE2A34270"
+				title: "{homestead.homestead.quests3.tasks0.title}"
+				type: "checkmark"
+			}]
+			title: "{homestead.homestead.quests3.title}"
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{homestead.homestead.quests4.description0}"
+				""
+				"{homestead.homestead.quests4.description1}"
+				""
+				"{homestead.homestead.quests4.description2}"
+				""
+				"{homestead.homestead.quests4.description3}"
+				""
+				"{homestead.homestead.quests4.description4}"
+				""
+				"{homestead.homestead.quests4.description5}"
+				""
+				"{homestead.homestead.quests4.description6}"
+				""
+				"{homestead.homestead.quests4.description7}"
+			]
+			icon: "cozystudioscore:cozy_crumbs"
+			id: "2689B2FD34CD485B"
+			tasks: [{
+				id: "3AB82C6C8469DE23"
+				title: "{homestead.homestead.quests4.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+	]
+	title: "{homestead.homestead.title}"
+}

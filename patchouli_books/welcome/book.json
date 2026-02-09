@@ -1,0 +1,14 @@
+{
+  "name": "Добро пожаловать в Homestead",
+  "landing_text": "Добро пожаловать в Homestead — мир, созданный терпением, стремлением и тихим гулом изобретений. Здесь каждое вращающееся колесо рассказывает свою историю. Каждое поле хранит наследие неутомимых рук и пытливых умов. Возделываете ли вы землю или возитесь с шестерёнками — вы становитесь частью чего-то гораздо большего, чем кажется на первый взгляд. Не спешите. Стройте с душой. И помните... Даже самая крошечная искра способна изменить этот мир.",
+  "version": 1,
+  "creative_tab": "minecraft:tools_and_utilities",
+  "book_texture": "patchouli:textures/gui/book_green.png",
+  "show_progress": false,
+  "use_blocky_font": true,
+  "i18n": false,
+  "model": "patchouli:book_green",
+  "pamphlet": true,
+  "default_category": "welcome:welcome",
+  "use_resource_pack": true
+}

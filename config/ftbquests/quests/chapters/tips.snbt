@@ -1,0 +1,583 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tips"
+	group: ""
+	icon: "minecraft:writable_book"
+	id: "58C25CBD3341DC76"
+	images: [{
+		click: "#49B1251816EA4218"
+		height: 6.0d
+		hover: [
+			"Welcome to the Tips Page!"
+			"          Click Me!"
+		]
+		image: "minecraft:textures/gui/info_icon.png"
+		rotation: 0.0d
+		width: 6.0d
+		x: 0.5d
+		y: -4.0d
+	}]
+	order_index: 21
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{homestead.tips.quests0.description0}"
+				""
+				"{homestead.tips.quests0.description1}"
+				""
+				"{homestead.tips.quests0.description2}"
+				""
+				"{homestead.tips.quests0.description3}"
+				""
+				"{homestead.tips.quests0.description4}"
+				""
+				"{homestead.tips.quests0.description5}"
+				""
+				"{homestead.tips.quests0.description6}"
+			]
+			id: "49B1251816EA4218"
+			invisible: true
+			shape: "square"
+			size: 5.0d
+			tasks: [{
+				id: "34AAE1E6983BD2C3"
+				title: "{homestead.tips.quests0.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: 0.4642857142857153d
+			y: -4.017857142857146d
+		}
+		{
+			description: [
+				"{homestead.tips.quests1.description0}"
+				""
+				"{homestead.tips.quests1.description1}"
+				""
+				"{homestead.tips.quests1.description2}"
+			]
+			icon: "ironchests:diamond_chest"
+			id: "7DF4A71CE3985EE9"
+			tasks: [{
+				id: "2DFF33356C7C140B"
+				title: "{homestead.tips.quests1.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: -7.5d
+		}
+		{
+			description: [
+				"{homestead.tips.quests2.description0}"
+				""
+				"{homestead.tips.quests2.description1}"
+			]
+			icon: "lootr:lootr_chest"
+			id: "70D5524715BEAA10"
+			tasks: [{
+				id: "4E8DC4FAA0619F6E"
+				title: "{homestead.tips.quests2.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -7.5d
+		}
+		{
+			description: [
+				"{homestead.tips.quests3.description0}"
+				""
+				"{homestead.tips.quests3.description1}"
+				"{homestead.tips.quests3.description2}"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_axe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6FF2A6C97ED4224A"
+			tasks: [{
+				id: "69FD5EBF9205F65A"
+				title: "{homestead.tips.quests3.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: -7.5d
+		}
+		{
+			description: ["{homestead.tips.quests4.description0}"]
+			icon: "trashcans:item_trash_can"
+			id: "06EC0F06D47E5243"
+			tasks: [{
+				id: "3C6580DF851774BD"
+				title: "{homestead.tips.quests4.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: -7.5d
+		}
+		{
+			description: ["{homestead.tips.quests5.description0}"]
+			icon: "beachparty:seashell"
+			id: "03C2FB950A9DFA99"
+			tasks: [{
+				id: "154B405EF221A5B4"
+				title: "{homestead.tips.quests5.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -7.5d
+		}
+		{
+			description: [
+				"{homestead.tips.quests6.description0}"
+				""
+				"{homestead.tips.quests6.description1}"
+			]
+			icon: "twigs:tangerine_seashell"
+			id: "191BEE4673E23683"
+			tasks: [{
+				id: "2DC782F82BE9CC29"
+				title: "{homestead.tips.quests6.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"{homestead.tips.quests7.description0}"
+				""
+				"{homestead.tips.quests7.description1}"
+				""
+				"{homestead.tips.quests7.description2}"
+			]
+			icon: "twigs:twig"
+			id: "71C047A46A1F158F"
+			tasks: [{
+				id: "2577767C191A084D"
+				title: "{homestead.tips.quests7.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"{homestead.tips.quests8.description0}"
+				""
+				"{homestead.tips.quests8.description1}"
+				""
+				"{homestead.tips.quests8.description2}"
+			]
+			icon: "natures_spirit:yellow_wildflower"
+			id: "7CCF924A05DA76C6"
+			tasks: [{
+				id: "03A059564CC3D8F4"
+				title: "{homestead.tips.quests8.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -6.0d
+		}
+		{
+			description: [
+				"{homestead.tips.quests9.description0}"
+				""
+				"{homestead.tips.quests9.description1}"
+			]
+			icon: "spawn:roasted_sunflower_seeds"
+			id: "73D692AD71F2A091"
+			tasks: [{
+				id: "2314429774B6B4D9"
+				title: "{homestead.tips.quests9.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"{homestead.tips.quests10.description0}"
+				""
+				"{homestead.tips.quests10.description1}"
+				""
+				"{homestead.tips.quests10.description2}"
+				""
+				"{homestead.tips.quests10.description3}"
+				""
+				"{homestead.tips.quests10.description4}"
+				""
+				"{homestead.tips.quests10.description5}"
+				""
+				"{homestead.tips.quests10.description6}"
+				""
+				"{homestead.tips.quests10.description7}"
+			]
+			icon: "simple_copper_pipes:copper_pipe"
+			id: "1EF602A50E861F46"
+			tasks: [{
+				id: "31212E6E6B0A8FBE"
+				title: "{homestead.tips.quests10.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			description: [
+				"{homestead.tips.quests11.description0}"
+				""
+				"{homestead.tips.quests11.description1}"
+				""
+				"{homestead.tips.quests11.description2}"
+				""
+				"{homestead.tips.quests11.description3}"
+				""
+				"{homestead.tips.quests11.description4}"
+				""
+				"{homestead.tips.quests11.description5}"
+				""
+				"{homestead.tips.quests11.description6}"
+				""
+				"{homestead.tips.quests11.description7}"
+				""
+				"{homestead.tips.quests11.description8}"
+				""
+				"{homestead.tips.quests11.description9}"
+			]
+			icon: {
+				Count: 1
+				id: "constructionwand:diamond_wand"
+				tag: {
+					Damage: 0
+					wand_options: { }
+				}
+			}
+			id: "1A90A13DEC730B55"
+			tasks: [{
+				id: "3E2EF41C7753D390"
+				title: "{homestead.tips.quests11.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -5.0d
+		}
+		{
+			description: ["{homestead.tips.quests12.description0}"]
+			icon: "craftingpad:craftingpad"
+			id: "193FFCA0EC8F69CF"
+			tasks: [{
+				id: "244DCED79B1BA139"
+				title: "{homestead.tips.quests12.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"{homestead.tips.quests13.description0}"
+				""
+				"{homestead.tips.quests13.description1}"
+				""
+				"{homestead.tips.quests13.description2}"
+				""
+				"{homestead.tips.quests13.description3}"
+				""
+				"{homestead.tips.quests13.description4}"
+				""
+				"{homestead.tips.quests13.description5}"
+				"{homestead.tips.quests13.description6}"
+			]
+			icon: "minecraft:music_disc_pigstep"
+			id: "577E3E7F53834444"
+			tasks: [{
+				id: "39FC2FEC741B5DED"
+				title: "{homestead.tips.quests13.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"{homestead.tips.quests14.description0}"
+				""
+				"{homestead.tips.quests14.description1}"
+				""
+				"{homestead.tips.quests14.description2}"
+				""
+				"{homestead.tips.quests14.description3}"
+				""
+				"{homestead.tips.quests14.description4}"
+				""
+				"{homestead.tips.quests14.description5}"
+				""
+				"{homestead.tips.quests14.description6}"
+			]
+			icon: {
+				Count: 1
+				id: "umbrellas:umbrella"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1DFBB5C5D53F2EE3"
+			tasks: [{
+				id: "119A36B1F47CCA12"
+				title: "{homestead.tips.quests14.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"{homestead.tips.quests15.description0}"
+				""
+				"{homestead.tips.quests15.description1}"
+				""
+				"{homestead.tips.quests15.description2}"
+				""
+				"{homestead.tips.quests15.description3}"
+				""
+				"{homestead.tips.quests15.description4}"
+				""
+				"{homestead.tips.quests15.description5}"
+				""
+				"{homestead.tips.quests15.description6}"
+			]
+			icon: {
+				Count: 1
+				id: "gofish:soul_rod"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5A12AF8EC722627B"
+			tasks: [{
+				id: "1A01B22DAA989385"
+				title: "{homestead.tips.quests15.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"{homestead.tips.quests16.description0}"
+				""
+				"{homestead.tips.quests16.description1}"
+				""
+				"{homestead.tips.quests16.description2}"
+				""
+				"{homestead.tips.quests16.description3}"
+			]
+			icon: "supplementaries:bellows"
+			id: "657455402FA79E5B"
+			tasks: [{
+				id: "4FECB2AC79DC0422"
+				title: "{homestead.tips.quests16.tasks0.title}"
+				type: "checkmark"
+			}]
+			title: "{homestead.tips.quests16.title}"
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"{homestead.tips.quests17.description0}"
+				""
+				"{homestead.tips.quests17.description1}"
+			]
+			icon: "minecraft:leather"
+			id: "6CCF735475110060"
+			tasks: [{
+				id: "4F9E29C180DD720B"
+				title: "{homestead.tips.quests17.tasks0.title}"
+				type: "checkmark"
+			}]
+			title: "{homestead.tips.quests17.title}"
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"{homestead.tips.quests18.description0}"
+				""
+				"{homestead.tips.quests18.description1}"
+				""
+				"{homestead.tips.quests18.description2}"
+				""
+				"{homestead.tips.quests18.description3}"
+			]
+			icon: "minecraft:white_wool"
+			id: "037D019B5F37707F"
+			tasks: [{
+				id: "5CF89BCEA083F186"
+				title: "{homestead.tips.quests18.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"{homestead.tips.quests19.description0}"
+				""
+				"{homestead.tips.quests19.description1}"
+			]
+			icon: "wildernature:minisheep_spawn_egg"
+			id: "2033778989209CE2"
+			tasks: [{
+				id: "47D8BB0C83A8BDD1"
+				title: "{homestead.tips.quests19.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -7.0d
+		}
+		{
+			description: [
+				"{homestead.tips.quests20.description0}"
+				""
+				"{homestead.tips.quests20.description1}"
+			]
+			icon: "clutter:mossbloom_antler"
+			id: "271D8569B1FFA1D1"
+			tasks: [{
+				id: "14014DC76B0D116A"
+				title: "{homestead.tips.quests20.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: -7.0d
+		}
+		{
+			description: [
+				"{homestead.tips.quests21.description0}"
+				""
+				"{homestead.tips.quests21.description1}"
+				""
+				"{homestead.tips.quests21.description2}"
+			]
+			icon: "mcwpaths:cherry_planks_path"
+			id: "1088813B7A8F78BD"
+			tasks: [{
+				id: "558A4C22807EBB86"
+				title: "{homestead.tips.quests21.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			description: [
+				"{homestead.tips.quests22.description0}"
+				""
+				"{homestead.tips.quests22.description1}"
+			]
+			icon: "trowel:trowel"
+			id: "792671B2BB0E8F4F"
+			tasks: [{
+				id: "2A1EC75AFDAA03EE"
+				title: "{homestead.tips.quests22.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			description: [
+				""
+				"{image:ftbquests:textures/homestead/saddle_recipe.png width:103 height:50 align:center}"
+				""
+				"{homestead.tips.quests23.description0}"
+				"{homestead.tips.quests23.description1}"
+				"{homestead.tips.quests23.description2}"
+				"{homestead.tips.quests23.description3}"
+			]
+			icon: "minecraft:saddle"
+			id: "67A53B779633EB50"
+			tasks: [{
+				id: "49C90C11D35336AE"
+				title: "{homestead.tips.quests23.tasks0.title}"
+				type: "checkmark"
+			}]
+			title: "{homestead.tips.quests23.title}"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				""
+				"{image:ftbquests:textures/homestead/nametag_recipe.png width:103 height:50 align:center}"
+				""
+				"{homestead.tips.quests24.description0}"
+				"{homestead.tips.quests24.description1}"
+				"{homestead.tips.quests24.description2}"
+			]
+			icon: "minecraft:name_tag"
+			id: "59160BFCA583C3FF"
+			tasks: [{
+				id: "20EE26F5AA273F68"
+				title: "{homestead.tips.quests24.tasks0.title}"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"{homestead.tips.quests25.description0}"
+				""
+				"{homestead.tips.quests25.description1}"
+				""
+				"{homestead.tips.quests25.description2}"
+			]
+			id: "4A53F0D858F61974"
+			tasks: [{
+				id: "7001514EB82DB8CB"
+				item: {
+					Count: 1
+					id: "justhammers:netherite_destructor_hammer"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "{homestead.tips.quests25.title}"
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"{homestead.tips.quests26.description0}"
+				""
+				"{homestead.tips.quests26.description1}"
+				""
+				"{homestead.tips.quests26.description2}"
+			]
+			id: "352C52678503D2FF"
+			tasks: [{
+				id: "15392C70F1FC0909"
+				item: {
+					Count: 1
+					id: "excavatorsandhammers:diamond_excavator"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "{homestead.tips.quests26.title}"
+			x: 5.0d
+			y: -4.0d
+		}
+	]
+	title: "{homestead.tips.title}"
+}
